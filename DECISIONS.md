@@ -15,6 +15,7 @@
 - **Integration tests:** Add end-to-end tests against a real PostgreSQL instance using Testcontainers and `WebApplicationFactory`, since current tests cover domain and application logic with a fake repository.
 - **Transient conflict retries:** Retry serialization failures with brief backoff instead of immediately returning `409 Conflict`.
 - **Explicit test configurations:** Pass explicit `FeeOptions` values in unit tests rather than relying on class defaults.
+- **Live cloud deployment:** Deploy the API and PostgreSQL database to a cloud environment and expose a public Swagger UI link so reviewers can test the endpoints directly without running Docker locally.
 
 ## How I Used AI
 
