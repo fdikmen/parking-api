@@ -1,2 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk.Web">
+  <ItemGroup>
+    <ProjectReference Include="..\ParkingGarage.Application\ParkingGarage.Application.csproj" />
+    <ProjectReference Include="..\ParkingGarage.Infrastructure\ParkingGarage.Infrastructure.csproj" />
+    <ProjectReference Include="..\ParkingGarage.Domain\ParkingGarage.Domain.csproj" />
+  </ItemGroup>
 </Project>
